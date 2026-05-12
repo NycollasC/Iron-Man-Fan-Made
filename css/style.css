@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
+
+body{
+    font-family: 'Montserrat', sans-serif;
+    background-image:
+    linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.9)),
+    url(../imagens/fundo.jpg);
+    color: white;
+    font-size: 16px;
+    min-height: 100vh;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.75);
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    border-radius: 12px;
+}
+.nav a{
+    margin: 10px;
+    color: #00B9E8;
+}
+a{
+    color: #00B9E8;
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+.container{
+    background-color: rgba(0, 0, 0, 0.75);
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 800px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    text-align: center;
+}
+ul{
+    display: inline-block;
+    text-align: left;
+}
+.list ul{
+    display: block;
+}
+.rodape{
+    background-color: #0a0a0a;
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    font-size: 14px;
+    border-radius: 3px;
+}
+@media(max-width: 768px){
+    .bloco{
+        flex-direction: column;
+        padding: 20px;
+        margin: 40px 0;
+    }
+}
+.tabela-conteudo{
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #1B1B1B;
+    margin-top: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.tabela-conteudo,
+.tabela-conteudo th,
+.tabela-conteudo td{
+    border: 2px solid #8B0000;
+    border-radius: 10px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+.tabela-conteudo th{
+    padding: 7px;
+    background-color: #343434;
+}
+.tabela-conteudo td{
+    padding: 5px;
+    font-size: 14px;
+}
+caption{
+    background-color: #1B1B1B;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 18px;
+    padding: 10px;
+    font-weight: bold;
+    overflow: hidden;
+    border: 5px solid #8B0000;
+    border-bottom: none;
+}
+tr:nth-child(even){
+    background-color: #343434;
+}
+tr:hover, th:hover, caption:hover{
+    background-color: #555D50;
+}
+img{
+    border-radius: 10px;
+}
